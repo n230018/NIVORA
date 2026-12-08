@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NIVORA — premium winter lifestyle essentials. Wrapped in Warmth.">
+  <title>NIVORA | Wrapped in Warmth</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="NIVORA home">
+        <img src="images/logo.svg" alt="" class="brand-mark">
+        <span>NIVORA</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">Our Story</a>
+        <a href="#products">Collections</a>
+        <a href="#pricing">Price Guide</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <span class="cart-count" id="cartCount" aria-live="polite">Cart (0)</span>
+        <button class="theme-button" id="themeToggle" type="button" aria-label="Toggle dark theme">☾</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="eyebrow">THE WINTER EDITION</p>
+        <p class="greeting" id="greeting">Welcome to NIVORA</p>
+        <h1>Find your<br><em>warmth.</em></h1>
+        <p class="hero-tagline">Wrapped in Warmth.</p>
+        <p class="hero-copy">Thoughtful winter essentials designed to make every chilly day feel a little more comforting.</p>
+        <a class="button button-light" href="#products">Explore Collection <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-note">COMFORT · STYLE · EVERYDAY</div>
+    </section>
+
+    <section class="intro section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>Warm moments.<br><em>Beautifully made.</em></h2>
+      </div>
+      <div class="intro-copy">
+        <p>NIVORA is a winter lifestyle brand bringing together comfort, warmth and timeless everyday style. From cosy layers to home comforts, we make winter feel welcoming.</p>
+        <h3>Why choose NIVORA?</h3>
+        <ul class="feature-list">
+          <li>Comfort-focused everyday essentials</li>
+          <li>Simple, timeless designs</li>
+          <li>Curated products for the winter season</li>
+          <li>A warm and easy shopping experience</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="how-section">
+      <div class="container how-inner">
+        <div>
+          <p class="eyebrow">MADE SIMPLE</p>
+          <h2>Your comfort,<br><em>in three steps.</em></h2>
+        </div>
+        <ol class="steps-list">
+          <li><span>01</span><div><strong>Explore</strong><p>Discover your winter favourites.</p></div></li>
+          <li><span>02</span><div><strong>Choose</strong><p>Select the essentials you love.</p></div></li>
+          <li><span>03</span><div><strong>Enquire</strong><p>Send us your enquiry to get started.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="products-section section container" id="products">
+      <div class="section-title-row">
+        <div>
+          <p class="eyebrow">THE NIVORA COLLECTION</p>
+          <h2>Winter <em>essentials.</em></h2>
+        </div>
+        <p class="section-side-note">A little more warmth<br>for every day.</p>
+      </div>
+      <div class="filter-row" id="filterButtons" aria-label="Filter products">
+        <button class="filter-button active" data-category="All" type="button">All</button>
+        <button class="filter-button" data-category="Wear" type="button">Wear</button>
+        <button class="filter-button" data-category="Home" type="button">Home</button>
+        <button class="filter-button" data-category="Accessories" type="button">Accessories</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="cart-message" id="cartMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="quote-banner">
+      <div class="container quote-content">
+        <p class="eyebrow">A NIVORA PROMISE</p>
+        <h2>Winter is a feeling.<br><em>Make it a warm one.</em></h2>
+      </div>
+    </section>
+
+    <section class="pricing-section section container" id="pricing">
+      <div class="section-heading centered">
+        <p class="eyebrow">A QUICK PRICE GUIDE</p>
+        <h2>Comfort for <em>every day.</em></h2>
+        <p>Sample prices for our student lab demonstration.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>NIVORA sample collection price list</caption>
+          <thead><tr><th scope="col">Category</th><th scope="col">Popular pick</th><th scope="col">Starting price</th></tr></thead>
+          <tbody>
+            <tr><td>Wear</td><td>Winter Sweater</td><td>₹899</td></tr>
+            <tr><td>Home</td><td>Fleece Blanket</td><td>₹1,299</td></tr>
+            <tr><td>Accessories</td><td>Winter Cap</td><td>₹349</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="find-section section" id="find-us">
+      <div class="container find-grid">
+        <div>
+          <p class="eyebrow">FIND YOUR NIVORA</p>
+          <h2>Warmth knows<br><em>no boundaries.</em></h2>
+          <p>We're imagining a brand that begins in India and brings cosy essentials to customers everywhere. This map is an illustrative view of India, not a physical store address.</p>
+        </div>
+        <div class="map-frame">
+          <iframe title="Map showing India" src="https://www.openstreetmap.org/export/embed.html?bbox=68.1%2C6.5%2C97.4%2C35.8&layer=mapnik" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section container" id="contact">
+      <div class="contact-info">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Say hello<br><em>to warmth.</em></h2>
+        <p>Have a question or want to know more about our collection? Send NIVORA an enquiry.</p>
+        <a class="contact-email" href="mailto:hello@nivora.example">hello@nivora.example</a>
+        <div class="social-links">
+          <a href="https://www.instagram.com/" class="external-link" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://www.linkedin.com/" class="external-link" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+        <p class="small-note">Demo email address — replace it with your brand email before publishing.</p>
+      </div>
+      <form class="contact-form" id="enquiryForm" novalidate>
+        <div class="form-field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+          <small class="error" id="nameError"></small>
+        </div>
+        <div class="form-field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <small class="error" id="emailError"></small>
+        </div>
+        <div class="form-field">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us what you're looking for..." required></textarea>
+          <small class="error" id="messageError"></small>
+        </div>
+        <button class="button button-dark" type="submit">Send Enquiry <span aria-hidden="true">→</span></button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#top"><img src="images/logo.svg" alt="" class="brand-mark"><span>NIVORA</span></a>
+      <p>Wrapped in Warmth.</p>
+      <p>© <span id="year"></span> NIVORA. Student lab demonstration.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+  <button class="back-top-floating" id="backTop" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
